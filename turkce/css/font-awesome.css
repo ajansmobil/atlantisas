@@ -6,8 +6,8 @@
  * -------------------------- */
 @font-face {
   font-family: 'FontAwesome';
-  src: url('https://web.archive.org/web/20181008194114/http://atlantisas.com/turkce/fonts/fontawesome-webfont.eot?v=4.7.0');
-  src: url('https://web.archive.org/web/20181008194114/http://atlantisas.com/turkce/fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'), url('https://web.archive.org/web/20181008194114/http://atlantisas.com/turkce/fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'), url('https://web.archive.org/web/20181008194114/http://atlantisas.com/turkce/fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'), url('https://web.archive.org/web/20181008194114/http://atlantisas.com/turkce/fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'), url('https://web.archive.org/web/20181008194114/http://atlantisas.com/turkce/fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');
+  src: url('../../english/fonts/fontawesome-webfont.eot?v=4.7.0');
+  src: url('../../english/fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'), url('../../english/fonts/fontawesome-webfont-3c156068.woff2?v=4.7.0') format('woff2'), url('../../english/fonts/fontawesome-webfont-3c156068.woff?v=4.7.0') format('woff'), url('../../english/fonts/fontawesome-webfont-3c156068.ttf?v=4.7.0') format('truetype'), url('../../english/fonts/fontawesome-webfont-3c156068.svg?v=4.7.0#fontawesomeregular') format('svg');
   font-weight: normal;
   font-style: normal;
 }

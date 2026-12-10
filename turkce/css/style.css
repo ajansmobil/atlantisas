@@ -29,9 +29,9 @@
 /*-------------Import fonts ---------------------------------------*/
 @font-face {
 	font-family:'FuturaPT-Book';
-	src: url('https://web.archive.org/web/20181009024000/http://atlantisas.com/turkce/fonts/FuturaPT-Book_gdi.eot');
-	src: url('https://web.archive.org/web/20181009024000/http://atlantisas.com/turkce/fonts/FuturaPT-Book_gdi.eot?#iefix') format('embedded-opentype'),
-		url('https://web.archive.org/web/20181009024000/http://atlantisas.com/turkce/fonts/FuturaPT-Book_gdi.woff') format('woff'),
+	src: url('../../english/fonts/FuturaPT-Book_gdi.eot');
+	src: url('../../english/fonts/FuturaPT-Book_gdi.eot?#iefix') format('embedded-opentype'),
+		url('../../english/fonts/FuturaPT-Book_gdi.woff') format('woff'),
 		url('../fonts/FuturaPT-Book_gdi.ttf') format('truetype'),
 		url('../fonts/FuturaPT-Book_gdi.svg#FuturaPT-Book') format('svg');
 }
@@ -40,9 +40,9 @@
 	font-weight: 600;
 	src: url('../fonts/futurastd-bold.eot');
 	src: url('../fonts/futurastd-bold.eot#iefix') format('embedded-opentype'),
-		url('https://web.archive.org/web/20181009024000/http://atlantisas.com/turkce/fonts/futurastd-bold.woff') format('woff'),
+		url('../../english/fonts/futurastd-bold.woff') format('woff'),
 		url('../fonts/futurastd-bold.ttf') format('truetype'),
-		url('https://web.archive.org/web/20181009024000/http://atlantisas.com/turkce/fonts/futurastd-bold.svg#FuturaPT-Book') format('svg');
+		url('../../english/fonts/futurastd-bold.svg#FuturaPT-Book') format('svg');
 }
 /*-------------General Style---------------------------------------*/
 html{

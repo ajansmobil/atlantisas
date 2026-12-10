@@ -499,7 +499,7 @@ img.mfp-img {
 }
 /* mouse grab icon */
 .grabbing { 
-    cursor:url(https://web.archive.org/web/20190615072109/http://atlantisas.com/english/images/grabbing.png) 8 8, move;
+    cursor:url(data:,) 8 8, move;
 }
 /* fix */
 .owl-carousel  .owl-wrapper,
