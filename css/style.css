@@ -1,0 +1,74 @@
+html, body {
+  height: 100%;
+  background-color: #000;
+
+}
+.jumbotron { background-color: #000 !important; }
+
+.vertical-center {
+  height:100%;
+  width:100%;
+
+  text-align: center;
+  font: 0/0 a;
+}
+
+.vertical-center:before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  height: 100%;
+}
+.logo {
+    max-width:600px;
+    padding: 0 50px;
+}
+.vertical-center > .container {
+  max-width: 100%;
+
+  display: inline-block;
+  vertical-align: middle;
+  font: 16px/1 "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.box {
+  margin: 50px auto 50px auto;
+  position: relative;
+  /* display: inline-block; */
+  width: 150px;
+  height: auto;
+  -webkit-transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+  transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.box:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  -webkit-transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+  transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)
+}
+.box:hover {
+  -webkit-transform: scale(1.25, 1.25);
+  transform: scale(1.25, 1.25)
+}
+
+hr {
+    border: 0 !important;
+    height: 1px !important;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0));
+    margin-top: 60px !important;
+    animation-delay: 500ms !important;
+}
+
+
+.animate-a { animation-delay: 600ms !important; }
+.animate-b { animation-delay: 400ms !important; }
+.animate-c { animation-delay: 300ms !important; }
+.animate-d { animation-delay: 300ms !important; }
+.animate-e { animation-delay: 400ms !important; }
+.animate-f { animation-delay: 600ms !important; }
